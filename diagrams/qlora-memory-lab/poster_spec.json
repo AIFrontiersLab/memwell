@@ -1,0 +1,63 @@
+{
+  "boxes": [
+    {
+      "detail": "Collect and preprocess data from various sources",
+      "id": "1",
+      "label": "Data Ingestion"
+    },
+    {
+      "detail": "Quantized Low-Rank Adaptation for efficient training",
+      "id": "2",
+      "label": "QLoRA Model"
+    },
+    {
+      "detail": "Optimize memory usage for model training and inference",
+      "id": "3",
+      "label": "Memory Management"
+    },
+    {
+      "detail": "Integrate insights from three AI models",
+      "id": "4",
+      "label": "AI Perspectives"
+    },
+    {
+      "detail": "Assess model performance and accuracy",
+      "id": "5",
+      "label": "Evaluation & Testing"
+    },
+    {
+      "detail": "Deploy the tested model into production",
+      "id": "6",
+      "label": "Deployment"
+    }
+  ],
+  "flows": [
+    {
+      "from": "1",
+      "label": "Preprocessed data fed into QLoRA",
+      "to": "2"
+    },
+    {
+      "from": "2",
+      "label": "Model training with memory optimization",
+      "to": "3"
+    },
+    {
+      "from": "3",
+      "label": "Incorporate AI perspectives for enhanced insights",
+      "to": "4"
+    },
+    {
+      "from": "4",
+      "label": "Validate model with comprehensive testing",
+      "to": "5"
+    },
+    {
+      "from": "5",
+      "label": "Successful models moved to deployment",
+      "to": "6"
+    }
+  ],
+  "subtitle": "One concept. Three AI perspectives. One tested architecture.",
+  "title": "QLoRA Memory Lab"
+}

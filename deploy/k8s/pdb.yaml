@@ -1,0 +1,9 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: qlora-memory-lab
+  namespace: qlora-memory-lab
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels: {app.kubernetes.io/name: qlora-memory-lab}

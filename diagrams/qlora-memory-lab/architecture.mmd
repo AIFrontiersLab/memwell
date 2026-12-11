@@ -1,0 +1,29 @@
+flowchart LR
+  1["Data Ingestion"]
+  2["QLoRA Model"]
+  3["Memory Management"]
+  4["AI Perspectives"]
+  5["Evaluation & Testing"]
+  6["Deployment"]
+  1 -->|Preprocessed data fed into QLoRA| 2
+  2 -->|Model training with memory optimization| 3
+  3 -->|Incorporate AI perspectives for enhanced insights| 4
+  4 -->|Validate model with comprehensive testing| 5
+  5 -->|Successful models moved to deployment| 6
+
+flowchart TB
+  subgraph happy [Happy path]
+    h_1["Data Ingestion"]
+    h_2["QLoRA Model"]
+    h_3["Memory Management"]
+    h_4["AI Perspectives"]
+    h_5["Evaluation & Testing"]
+    h_6["Deployment"]
+    h_1 --> h_2
+    h_2 --> h_3
+    h_3 --> h_4
+    h_4 --> h_5
+    h_5 --> h_6
+  end
+  fail["Failure / abstain"]
+  h_6 -.-> fail

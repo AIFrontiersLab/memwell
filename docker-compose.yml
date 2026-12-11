@@ -1,0 +1,9 @@
+services:
+  qlora-memory-lab:
+    build: .
+    ports: ["8080:8080"]
+    environment:
+      QLORA_MEMORY_LAB_CONFIG: /app/config/development.toml
+      QLORA_MEMORY_LAB_HTTP__HOST: 0.0.0.0
+    volumes:
+      - ./var:/app/var
